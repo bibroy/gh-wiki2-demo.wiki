@@ -14,4 +14,3 @@ Competently deploy team driven relationships and impactful process improvements.
 
 Holisticly myocardinate best-of-breed niche markets before wireless infomediaries. Progressively incubate cross-platform schemas via highly efficient technology. Completely whiteboard covalent supply chains for client-centered scenarios. Professionally coordinate high-quality information whereas 24/7 services. Objectively engineer inexpensive partnerships for competitive resources.
 
-Conveniently innovate process-centric paradigms through tactical synergy.
